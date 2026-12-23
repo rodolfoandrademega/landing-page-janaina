@@ -13,10 +13,6 @@ export const bioData = {
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=-7.8380813%2C-35.7579048",
     embedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.543119891444!2d-35.75790479999999!3d-7.8380813!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7abdca3e57ee847%3A0x2ee5956171636aa8!2sR.%20Dom%20Expedito%20Lopes%2C%20126%20-%20Centro%2C%20Surubim%20-%20PE%2C%2055750-000!5e0!3m2!1spt-BR!2sbr!4v1791649179382!5m2!1spt-BR!2sbr",
   },
-  rennove: {
-    title: "Conheça a Rennove",
-    subtitle: "Site em desenvolvimento",
-  },
   featuredLink: {
     title: "Agendar meu atendimento",
     subtitle: "Escolha seu horário pelo WhatsApp",

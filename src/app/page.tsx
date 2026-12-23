@@ -86,16 +86,6 @@ export default function Home() {
               <ArrowUpRight size={18} className={styles.cornerArrow} />
             </button>
 
-            <button type="button" className={styles.rennove} disabled>
-              <span className={styles.rennoveArt} aria-hidden="true">
-                <Image src="/images/janaina-consult.jpg" alt="" fill sizes="90px" />
-              </span>
-              <span className={styles.rennoveCopy}>
-                <span className={styles.cardEyebrow}>UM ESPAÇO PARA VOCÊ</span>
-                <strong>{bioData.rennove.title}</strong>
-                <small>{bioData.rennove.subtitle}</small>
-              </span>
-            </button>
           </nav>
           <footer className={styles.footer}>
             <span>BELEZA COM CUIDADO. CUIDADO COM VOCÊ.</span>
